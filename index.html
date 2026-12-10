@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Безопасная доска комментариев</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Безопасная доска комментариев</h1>
+
+        <div class="card">
+            <h2>Оставить комментарий</h2>
+            <form id="comment-form">
+                <div class="form-group">
+                    <label for="author-input">Имя (2-30 символов):</label>
+                    <input type="text" id="author-input" maxlength="30" placeholder="Введите имя">
+                </div>
+
+                <div class="form-group">
+                    <label for="text-input">Комментарий (1-200 символов):</label>
+                    <textarea id="text-input" rows="3" maxlength="200" placeholder="Введите комментарий"></textarea>
+                </div>
+
+                <div id="error-message" class="error-message hidden"></div>
+
+                <button type="submit">Добавить</button>
+            </form>
+        </div>
+
+        <div class="card">
+            <div class="comments-header">
+                <h2>Комментарии</h2>
+                <span class="counter">Всего: <strong id="comments-count">0</strong></span>
+            </div>
+
+            <p id="empty-message" class="empty-message">Комментариев пока нет.</p>
+            <ul id="comments-list" class="comments-list"></ul>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
